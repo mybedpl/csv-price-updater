@@ -1,0 +1,11 @@
+SKU;Nazwa produktu;Cena;Stan magazynowy;Kategoria
+PRD001;Laptop Gaming Pro 15";3499,00;12;Laptopy
+PRD002;Monitor 27" 4K;1748,00;25;Monitory
+PRD003;Klawiatura mechaniczna RGB;349,50;45;Akcesoria
+PRD004;Mysz bezprzewodowa;189,90;120;Akcesoria
+PRD005;Słuchawki nauszne ANC;599,00;30;Audio
+PRD006;Kamera internetowa 1080p;249,99;55;Kamery
+PRD007;Dysk SSD 1TB NVMe;419,00;80;Dyski
+PRD008;Zasilacz 750W Gold;489,00;18;Komponenty
+PRD009;Obudowa ATX z RGB;329,00;22;Komponenty
+PRD010;RAM 32GB DDR5;659,90;35;Pamięci
